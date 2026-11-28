@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# JetBrains / VSCode
+.idea/
+.vscode/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Output cache
+*.tmp
+
+# Course spec & local planning docs
+Practical Image processing Projects Academic Year 2026-2027.pdf
+PROJECT_PLAN.md
+
