@@ -16,6 +16,7 @@ ENV/
 
 # Output cache
 *.tmp
+output/
 
 # Course spec & local planning docs
 Practical Image processing Projects Academic Year 2026-2027.pdf
