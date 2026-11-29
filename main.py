@@ -3,11 +3,11 @@ import os
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from gui.app import ImageStudioApp
+from gui.app import App
 
 
 def main():
-    app = ImageStudioApp()
+    app = App()
     app.mainloop()
 
 

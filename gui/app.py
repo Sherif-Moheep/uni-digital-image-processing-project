@@ -15,7 +15,7 @@ from core.histogram import apply_histogram_equalization
 from core.noise import add_salt_and_pepper_noise, add_gaussian_noise
 
 
-class ImageStudioApp(ctk.CTk):
+class App(ctk.CTk):
     def __init__(self):
         super().__init__()
 
